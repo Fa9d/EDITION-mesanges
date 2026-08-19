@@ -1,0 +1,12 @@
+{
+  "people": [
+    {
+      "id": "pn-001",
+      "name": "Nation Exemple",
+      "region": "Est du Québec",
+      "short_bio": "Résumé public et non confidentiel sur la nation.",
+      "links": ["https://example.org"],
+      "contact_public": null
+    }
+  ]
+}
