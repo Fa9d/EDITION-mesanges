@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Les Mésanges — Tome I</title>
+  <link rel="stylesheet" href="/site/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Les Mésanges — Tome I</h1>
+    <p class="tagline">Direct, net et utile — le texte, ses sources, et les intervenants.</p>
+    <nav>
+      <a href="/site/index.html">Accueil</a>
+      <a href="/site/chapters.html">Lire</a>
+      <a href="/site/references.html">Références</a>
+      <a href="/site/people.html">Intervenants</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="left">
+      <h2>Sommaire</h2>
+      <ol>
+        <li><button data-src="https://raw.githubusercontent.com/Fa9d/EDITION-mesanges/main/I-LES%20M%C3%89SANGES-SAVOIR.pdf" class="load">I — SAVOIR (PDF)</button></li>
+        <li><button data-src="https://raw.githubusercontent.com/Fa9d/EDITION-mesanges/main/II-LES%20M%C3%89SANGES-AVOIR.pdf" class="load">II — AVOIR (PDF)</button></li>
+        <li><button data-src="https://raw.githubusercontent.com/Fa9d/EDITION-mesanges/main/III-LES%20M%C3%89SANGES-ETRE.pdf" class="load">III — ETRE (PDF)</button></li>
+      </ol>
+
+      <h3>Sources originales</h3>
+      <ul>
+        <li><a href="https://github.com/Fa9d/EDITION-mesanges/blob/main/LES%20M%C3%89SANGES-SAVOIR.docx">LES MÉSANGES-SAVOIR.docx</a></li>
+        <li><a href="https://github.com/Fa9d/EDITION-mesanges/blob/main/LES%20M%C3%89SANGES-AVOIR.docx">LES MÉSANGES-AVOIR.docx</a></li>
+        <li><a href="https://github.com/Fa9d/EDITION-mesanges/blob/main/LES%20M%C3%89SANGES-ETRE.docx">LES MÉSANGES-ETRE.docx</a></li>
+      </ul>
+
+      <div class="controls">
+        <button id="focus">Mode lecture (focus)</button>
+        <button id="download">Télécharger le chapitre</button>
+      </div>
+    </aside>
+
+    <section class="viewer">
+      <div id="viewerWrap">
+        <iframe id="viewer" src="" title="Lecteur PDF" frameborder="0"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Site généré automatiquement — la lecture et les références se trouvent dans le dépôt EDITION-mesanges.</small>
+  </footer>
+
+  <script src="/site/script.js"></script>
+</body>
+</html>
